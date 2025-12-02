@@ -59,7 +59,7 @@ jobs:
           tenant-id: ${{ secrets.azure_tenant_id }}
           solution-name: ${{ inputs.solution-name }}
           solution-output-file: ${{ inputs.solution-output-folder }}/${{ inputs.solution-name }}.zip
-          managed: false
+          managed: true
 
       - name: Unpack Solution
         uses: microsoft/powerplatform-actions/unpack-solution@v1
