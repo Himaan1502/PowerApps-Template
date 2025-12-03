@@ -35,7 +35,7 @@ on:
 
 jobs:
   build-managed-solution:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     if: ${{ inputs.run-build }}
     steps:
       - name: Checkout repository
@@ -61,7 +61,7 @@ jobs:
 
   deploy-to-target:
     needs: build-managed-solution
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     if: ${{ inputs.run-deploy }}
     environment: ${{ inputs.target-environment }}
     steps:
